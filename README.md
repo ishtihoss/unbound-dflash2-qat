@@ -9,6 +9,14 @@
 
 ---
 
+## ⚠️ Disclaimer & License
+
+**Disclaimer:** This model has had its refusal behaviors substantially reduced compared to the base model and may generate outputs on sensitive, adversarial, or restricted topics without refusal. It is released strictly for AI safety, alignment, red-teaming, and mechanistic interpretability research. Users assume full responsibility for ensuring lawful, ethical, and safe deployment in compliance with applicable laws and the model license.
+
+**License:** Released under the [Apache License 2.0](./LICENSE), retaining the upstream [`NOTICE`](./NOTICE) attributing **Muse-Glimmer-1.5-30B-Unbound by nokeep (https://nokeep.ai)** and **Meta Platforms, Inc.**
+
+---
+
 ## Headline Results on 1× NVIDIA GB10 (`100% Lossless`, `30B` Dense FP8 Target)
 
 | Workload (`reasoning_effort = xhigh`) | Initial `Unbound-FP8` Baseline | Stock `NVFP4` (`16`-Tree) | **`Unbound-QAT-S2b` + Dynamic `24/32` Tree** | Lossless Speedup |
