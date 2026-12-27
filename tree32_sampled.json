@@ -1,0 +1,49 @@
+{
+  "dflash_weight_bytes": 1981004800,
+  "gpu": "NVIDIA GB10",
+  "kv_cache": "nvfp4",
+  "load_seconds": 3.407713282,
+  "model": "Muse-Glimmer-1.5-30B-Unbound-FP8",
+  "results": [
+    {
+      "decode_std_tok_s": 2.1475987152482756,
+      "decode_tok_s": 26.97163210615642,
+      "gen_tokens": 512,
+      "label": "coding-turn1",
+      "prefill_tok_s": 1148.3790102987346,
+      "prompt_tokens": 172,
+      "spec_accepted": 1870,
+      "spec_drafted": 5718,
+      "spec_rounds": 671,
+      "spec_tok_per_round": 3.7868852459016393
+    },
+    {
+      "decode_std_tok_s": 2.730499124825175,
+      "decode_tok_s": 33.276469940020164,
+      "gen_tokens": 512,
+      "label": "coding-turn2",
+      "prefill_tok_s": 176.6969528996791,
+      "prompt_tokens": 705,
+      "spec_accepted": 2001,
+      "spec_drafted": 5077,
+      "spec_rounds": 547,
+      "spec_tok_per_round": 4.658135283363803
+    },
+    {
+      "decode_std_tok_s": 16.15733557853874,
+      "decode_tok_s": 30.212592996851487,
+      "gen_tokens": 512,
+      "label": "tg512",
+      "prefill_tok_s": 474.0232767263586,
+      "prompt_tokens": 64,
+      "spec_accepted": 1831,
+      "spec_drafted": 6455,
+      "spec_rounds": 719,
+      "spec_tok_per_round": 3.5465924895688454
+    }
+  ],
+  "speculation": "auto",
+  "state_bytes": 316669952,
+  "target_weight_bytes": 32698105856,
+  "workspace_bytes": 783913728
+}

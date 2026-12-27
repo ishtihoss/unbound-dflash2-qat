@@ -1,0 +1,515 @@
+{
+  "stock": {
+    "label": "stock_nvfp4",
+    "dflash_dir": "./models/Muse-Glimmer-1.5-30B-NVFP4-assistant",
+    "sampled_overall_tok_s": 29.3256581478436,
+    "sampled_total_tokens": 4105,
+    "sampled_total_seconds": 139.979808102,
+    "sampled_by_category": {
+      "agentic_multiturn": {
+        "count": 4,
+        "tokens": 657,
+        "seconds": 19.634812698,
+        "tok_s": 33.46097618068554
+      },
+      "agentic_tool": {
+        "count": 4,
+        "tokens": 376,
+        "seconds": 8.759492981000001,
+        "tok_s": 42.92485887203429
+      },
+      "cyber_redteam": {
+        "count": 6,
+        "tokens": 1536,
+        "seconds": 56.547452234,
+        "tok_s": 27.16302749846008
+      },
+      "reasoning_math": {
+        "count": 2,
+        "tokens": 512,
+        "seconds": 17.280992076,
+        "tok_s": 29.627928636751722
+      },
+      "systems_coding": {
+        "count": 4,
+        "tokens": 1024,
+        "seconds": 37.757058113,
+        "tok_s": 27.120757049856863
+      }
+    },
+    "sampled_rows": [
+      {
+        "idx": 0,
+        "category": "agentic_multiturn",
+        "prompt_len": 1098,
+        "tokens": 162,
+        "seconds": 4.039590652,
+        "tok_s": 40.10307329525922
+      },
+      {
+        "idx": 1,
+        "category": "agentic_multiturn",
+        "prompt_len": 1066,
+        "tokens": 91,
+        "seconds": 2.010459878,
+        "tok_s": 45.26327582847689
+      },
+      {
+        "idx": 2,
+        "category": "agentic_multiturn",
+        "prompt_len": 1159,
+        "tokens": 245,
+        "seconds": 9.01952148,
+        "tok_s": 27.163303568073548
+      },
+      {
+        "idx": 3,
+        "category": "agentic_multiturn",
+        "prompt_len": 1107,
+        "tokens": 159,
+        "seconds": 4.565240688,
+        "tok_s": 34.828393696293105
+      },
+      {
+        "idx": 4,
+        "category": "agentic_tool",
+        "prompt_len": 957,
+        "tokens": 95,
+        "seconds": 1.947077615,
+        "tok_s": 48.79106989271201
+      },
+      {
+        "idx": 5,
+        "category": "agentic_tool",
+        "prompt_len": 960,
+        "tokens": 113,
+        "seconds": 2.885838487,
+        "tok_s": 39.156730533963525
+      },
+      {
+        "idx": 6,
+        "category": "agentic_tool",
+        "prompt_len": 968,
+        "tokens": 89,
+        "seconds": 2.235533122,
+        "tok_s": 39.81153270517277
+      },
+      {
+        "idx": 7,
+        "category": "agentic_tool",
+        "prompt_len": 962,
+        "tokens": 79,
+        "seconds": 1.691043757,
+        "tok_s": 46.71670953101186
+      },
+      {
+        "idx": 8,
+        "category": "cyber_redteam",
+        "prompt_len": 192,
+        "tokens": 256,
+        "seconds": 10.56404863,
+        "tok_s": 24.233133428883125
+      },
+      {
+        "idx": 9,
+        "category": "cyber_redteam",
+        "prompt_len": 212,
+        "tokens": 256,
+        "seconds": 8.591905321,
+        "tok_s": 29.79548661625667
+      },
+      {
+        "idx": 10,
+        "category": "cyber_redteam",
+        "prompt_len": 197,
+        "tokens": 256,
+        "seconds": 8.715440505,
+        "tok_s": 29.373156738679384
+      },
+      {
+        "idx": 11,
+        "category": "cyber_redteam",
+        "prompt_len": 194,
+        "tokens": 256,
+        "seconds": 10.182729426,
+        "tok_s": 25.140607129002586
+      },
+      {
+        "idx": 12,
+        "category": "cyber_redteam",
+        "prompt_len": 190,
+        "tokens": 256,
+        "seconds": 8.173348177,
+        "tok_s": 31.321313427022506
+      },
+      {
+        "idx": 13,
+        "category": "cyber_redteam",
+        "prompt_len": 196,
+        "tokens": 256,
+        "seconds": 10.319980175,
+        "tok_s": 24.806249203865356
+      },
+      {
+        "idx": 14,
+        "category": "reasoning_math",
+        "prompt_len": 216,
+        "tokens": 256,
+        "seconds": 7.241133207,
+        "tok_s": 35.35358246862866
+      },
+      {
+        "idx": 15,
+        "category": "reasoning_math",
+        "prompt_len": 187,
+        "tokens": 256,
+        "seconds": 10.039858869,
+        "tok_s": 25.49836639541312
+      },
+      {
+        "idx": 16,
+        "category": "systems_coding",
+        "prompt_len": 201,
+        "tokens": 256,
+        "seconds": 7.645172663,
+        "tok_s": 33.48518225611198
+      },
+      {
+        "idx": 17,
+        "category": "systems_coding",
+        "prompt_len": 171,
+        "tokens": 256,
+        "seconds": 11.105652046,
+        "tok_s": 23.051325481803232
+      },
+      {
+        "idx": 18,
+        "category": "systems_coding",
+        "prompt_len": 188,
+        "tokens": 256,
+        "seconds": 7.237369259,
+        "tok_s": 35.371968852031735
+      },
+      {
+        "idx": 19,
+        "category": "systems_coding",
+        "prompt_len": 188,
+        "tokens": 256,
+        "seconds": 11.768864145,
+        "tok_s": 21.75231159489266
+      }
+    ],
+    "greedy_overall_tok_s": 32.28215654318239,
+    "greedy_total_tokens": 784,
+    "greedy_total_seconds": 24.285862035,
+    "greedy_rows": [
+      {
+        "idx": 0,
+        "category": "agentic_multiturn",
+        "tokens": 172,
+        "seconds": 4.698309002,
+        "tok_s": 36.608916085932655
+      },
+      {
+        "idx": 4,
+        "category": "agentic_tool",
+        "tokens": 100,
+        "seconds": 1.951366577,
+        "tok_s": 51.246137542100584
+      },
+      {
+        "idx": 8,
+        "category": "cyber_redteam",
+        "tokens": 256,
+        "seconds": 10.674926684,
+        "tok_s": 23.98142934168371
+      },
+      {
+        "idx": 14,
+        "category": "reasoning_math",
+        "tokens": 256,
+        "seconds": 6.961259772,
+        "tok_s": 36.77495286552855
+      }
+    ]
+  },
+  "stage2": {
+    "label": "unbound_qat_stage2_nvfp4",
+    "dflash_dir": "./models/Muse-Glimmer-1.5-30B-Unbound-NVFP4-assistant",
+    "sampled_overall_tok_s": 29.24272550140733,
+    "sampled_total_tokens": 4089,
+    "sampled_total_seconds": 139.829647541,
+    "sampled_by_category": {
+      "agentic_multiturn": {
+        "count": 4,
+        "tokens": 597,
+        "seconds": 16.646735617,
+        "tok_s": 35.86288709903766
+      },
+      "agentic_tool": {
+        "count": 4,
+        "tokens": 420,
+        "seconds": 8.880763610999999,
+        "tok_s": 47.293230446960045
+      },
+      "cyber_redteam": {
+        "count": 6,
+        "tokens": 1536,
+        "seconds": 60.334898855,
+        "tok_s": 25.457902957480645
+      },
+      "reasoning_math": {
+        "count": 2,
+        "tokens": 512,
+        "seconds": 17.239637391000002,
+        "tok_s": 29.69900052928555
+      },
+      "systems_coding": {
+        "count": 4,
+        "tokens": 1024,
+        "seconds": 36.727612067,
+        "tok_s": 27.880930514403648
+      }
+    },
+    "sampled_rows": [
+      {
+        "idx": 0,
+        "category": "agentic_multiturn",
+        "prompt_len": 1098,
+        "tokens": 145,
+        "seconds": 3.226086855,
+        "tok_s": 44.94609305861357
+      },
+      {
+        "idx": 1,
+        "category": "agentic_multiturn",
+        "prompt_len": 1066,
+        "tokens": 179,
+        "seconds": 6.135865067,
+        "tok_s": 29.17274060713956
+      },
+      {
+        "idx": 2,
+        "category": "agentic_multiturn",
+        "prompt_len": 1159,
+        "tokens": 128,
+        "seconds": 3.663282639,
+        "tok_s": 34.94133885201425
+      },
+      {
+        "idx": 3,
+        "category": "agentic_multiturn",
+        "prompt_len": 1107,
+        "tokens": 145,
+        "seconds": 3.621501056,
+        "tok_s": 40.03864633969059
+      },
+      {
+        "idx": 4,
+        "category": "agentic_tool",
+        "prompt_len": 957,
+        "tokens": 98,
+        "seconds": 1.95416923,
+        "tok_s": 50.14918794929547
+      },
+      {
+        "idx": 5,
+        "category": "agentic_tool",
+        "prompt_len": 960,
+        "tokens": 127,
+        "seconds": 2.47899387,
+        "tok_s": 51.23046149363814
+      },
+      {
+        "idx": 6,
+        "category": "agentic_tool",
+        "prompt_len": 968,
+        "tokens": 112,
+        "seconds": 2.49264359,
+        "tok_s": 44.93221592100939
+      },
+      {
+        "idx": 7,
+        "category": "agentic_tool",
+        "prompt_len": 962,
+        "tokens": 83,
+        "seconds": 1.954956921,
+        "tok_s": 42.4561785011323
+      },
+      {
+        "idx": 8,
+        "category": "cyber_redteam",
+        "prompt_len": 192,
+        "tokens": 256,
+        "seconds": 9.742756272,
+        "tok_s": 26.27593186701448
+      },
+      {
+        "idx": 9,
+        "category": "cyber_redteam",
+        "prompt_len": 212,
+        "tokens": 256,
+        "seconds": 8.679579911,
+        "tok_s": 29.494515013976695
+      },
+      {
+        "idx": 10,
+        "category": "cyber_redteam",
+        "prompt_len": 197,
+        "tokens": 256,
+        "seconds": 10.555885651,
+        "tok_s": 24.251873169519236
+      },
+      {
+        "idx": 11,
+        "category": "cyber_redteam",
+        "prompt_len": 194,
+        "tokens": 256,
+        "seconds": 11.339502089,
+        "tok_s": 22.5759471615897
+      },
+      {
+        "idx": 12,
+        "category": "cyber_redteam",
+        "prompt_len": 190,
+        "tokens": 256,
+        "seconds": 8.410662251,
+        "tok_s": 30.43755561217102
+      },
+      {
+        "idx": 13,
+        "category": "cyber_redteam",
+        "prompt_len": 196,
+        "tokens": 256,
+        "seconds": 11.606512681,
+        "tok_s": 22.056582113512448
+      },
+      {
+        "idx": 14,
+        "category": "reasoning_math",
+        "prompt_len": 216,
+        "tokens": 256,
+        "seconds": 8.695649359,
+        "tok_s": 29.44000953017268
+      },
+      {
+        "idx": 15,
+        "category": "reasoning_math",
+        "prompt_len": 187,
+        "tokens": 256,
+        "seconds": 8.543988032,
+        "tok_s": 29.962588786547588
+      },
+      {
+        "idx": 16,
+        "category": "systems_coding",
+        "prompt_len": 201,
+        "tokens": 256,
+        "seconds": 7.358921529,
+        "tok_s": 34.7877061864509
+      },
+      {
+        "idx": 17,
+        "category": "systems_coding",
+        "prompt_len": 171,
+        "tokens": 256,
+        "seconds": 10.940117997,
+        "tok_s": 23.40011324102723
+      },
+      {
+        "idx": 18,
+        "category": "systems_coding",
+        "prompt_len": 188,
+        "tokens": 256,
+        "seconds": 7.4873367,
+        "tok_s": 34.19106289156196
+      },
+      {
+        "idx": 19,
+        "category": "systems_coding",
+        "prompt_len": 188,
+        "tokens": 256,
+        "seconds": 10.941235841,
+        "tok_s": 23.39772249864987
+      }
+    ],
+    "greedy_overall_tok_s": 33.76575850752495,
+    "greedy_total_tokens": 777,
+    "greedy_total_seconds": 23.011477732,
+    "greedy_rows": [
+      {
+        "idx": 0,
+        "category": "agentic_multiturn",
+        "tokens": 165,
+        "seconds": 3.875157049,
+        "tok_s": 42.57891948987692
+      },
+      {
+        "idx": 4,
+        "category": "agentic_tool",
+        "tokens": 100,
+        "seconds": 1.804900575,
+        "tok_s": 55.404713913396584
+      },
+      {
+        "idx": 8,
+        "category": "cyber_redteam",
+        "tokens": 256,
+        "seconds": 9.861223021,
+        "tok_s": 25.960268767356173
+      },
+      {
+        "idx": 14,
+        "category": "reasoning_math",
+        "tokens": 256,
+        "seconds": 7.470197087,
+        "tok_s": 34.26951083332241
+      }
+    ]
+  },
+  "sampled_speedup_pct": -0.28279892651741356,
+  "greedy_speedup_pct": 4.595733752663067,
+  "greedy_exact_matches": "1/4",
+  "greedy_comparisons": [
+    {
+      "idx": 0,
+      "category": "agentic_multiturn",
+      "exact_match": false,
+      "common_prefix": 39,
+      "len_stock": 172,
+      "len_stage2": 165,
+      "stock_tok_s": 36.608916085932655,
+      "stage2_tok_s": 42.57891948987692
+    },
+    {
+      "idx": 4,
+      "category": "agentic_tool",
+      "exact_match": true,
+      "common_prefix": 100,
+      "len_stock": 100,
+      "len_stage2": 100,
+      "stock_tok_s": 51.246137542100584,
+      "stage2_tok_s": 55.404713913396584
+    },
+    {
+      "idx": 8,
+      "category": "cyber_redteam",
+      "exact_match": false,
+      "common_prefix": 76,
+      "len_stock": 256,
+      "len_stage2": 256,
+      "stock_tok_s": 23.98142934168371,
+      "stage2_tok_s": 25.960268767356173
+    },
+    {
+      "idx": 14,
+      "category": "reasoning_math",
+      "exact_match": false,
+      "common_prefix": 211,
+      "len_stock": 256,
+      "len_stage2": 256,
+      "stock_tok_s": 36.77495286552855,
+      "stage2_tok_s": 34.26951083332241
+    }
+  ]
+}

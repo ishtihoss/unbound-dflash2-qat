@@ -1,0 +1,22 @@
+Muse-Glimmer-1.5-30B-Unbound
+Copyright 2026 nokeep (https://nokeep.ai)
+
+This product includes the model weights and documentation developed by
+nokeep labs (https://nokeep.ai/labs/).
+
+Derived from meta-models/Muse-Glimmer-1.5-30B
+Copyright Meta Platforms, Inc. (https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)
+Licensed under the Apache License, Version 2.0.
+
+Pursuant to Section 4(d) of the Apache License, Version 2.0, any redistribution
+of these model weights, quantized builds (GGUF, Basalt, EXL3, MLX),
+fine-tunes, merges, or derivative works must retain this NOTICE file and
+attribution to nokeep ("Muse-Glimmer-1.5-30B-Unbound by nokeep",
+https://nokeep.ai) as well as the original meta-models/Muse-Glimmer-1.5-30B
+notices.
+
+Community request for hosted services (informational, non-modifying):
+nokeep is a small company, and being named is what keeps this open research
+going. If you serve this model or a derivative over an API or hosted app, we
+kindly ask that you credit "Muse-Glimmer-1.5-30B-Unbound by nokeep" with a
+link to https://nokeep.ai in your model list or documentation. Thank you.

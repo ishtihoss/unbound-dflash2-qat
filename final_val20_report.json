@@ -1,0 +1,426 @@
+{
+  "auto_stage2": {
+    "label": "auto24_32_stage2",
+    "dflash_dir": "./models/Muse-Glimmer-1.5-30B-Unbound-NVFP4-assistant",
+    "tree_width": "auto_24_32",
+    "greedy_exact_match": true,
+    "sampled_overall_tok_s": 31.704808442290584,
+    "sampled_by_category": {
+      "agentic_multiturn": {
+        "count": 4,
+        "tokens": 530,
+        "seconds": 12.450491328000002,
+        "tok_s": 42.5686011931175
+      },
+      "agentic_tool": {
+        "count": 4,
+        "tokens": 561,
+        "seconds": 9.29743738,
+        "tok_s": 60.33920714613084
+      },
+      "cyber_redteam": {
+        "count": 6,
+        "tokens": 1536,
+        "seconds": 56.864515499,
+        "tok_s": 27.011572797573763
+      },
+      "reasoning_math": {
+        "count": 2,
+        "tokens": 512,
+        "seconds": 15.536617055,
+        "tok_s": 32.9544068819813
+      },
+      "systems_coding": {
+        "count": 4,
+        "tokens": 1024,
+        "seconds": 37.155942759,
+        "tok_s": 27.55952141066221
+      }
+    },
+    "sampled_rows": [
+      {
+        "idx": 0,
+        "category": "agentic_multiturn",
+        "tokens": 124,
+        "seconds": 2.493010141,
+        "tok_s": 49.73906762780393
+      },
+      {
+        "idx": 1,
+        "category": "agentic_multiturn",
+        "tokens": 105,
+        "seconds": 2.332045092,
+        "tok_s": 45.02485837868181
+      },
+      {
+        "idx": 2,
+        "category": "agentic_multiturn",
+        "tokens": 160,
+        "seconds": 4.578861403,
+        "tok_s": 34.943184760991116
+      },
+      {
+        "idx": 3,
+        "category": "agentic_multiturn",
+        "tokens": 141,
+        "seconds": 3.046574692,
+        "tok_s": 46.28148470157383
+      },
+      {
+        "idx": 4,
+        "category": "agentic_tool",
+        "tokens": 102,
+        "seconds": 1.590999355,
+        "tok_s": 64.11064824096047
+      },
+      {
+        "idx": 5,
+        "category": "agentic_tool",
+        "tokens": 180,
+        "seconds": 3.114361114,
+        "tok_s": 57.796765824889505
+      },
+      {
+        "idx": 6,
+        "category": "agentic_tool",
+        "tokens": 196,
+        "seconds": 2.987534683,
+        "tok_s": 65.60593291696357
+      },
+      {
+        "idx": 7,
+        "category": "agentic_tool",
+        "tokens": 83,
+        "seconds": 1.604542228,
+        "tok_s": 51.72814934478621
+      },
+      {
+        "idx": 8,
+        "category": "cyber_redteam",
+        "tokens": 256,
+        "seconds": 10.974780968,
+        "tok_s": 23.326205848338898
+      },
+      {
+        "idx": 9,
+        "category": "cyber_redteam",
+        "tokens": 256,
+        "seconds": 9.212274663,
+        "tok_s": 27.78901078885472
+      },
+      {
+        "idx": 10,
+        "category": "cyber_redteam",
+        "tokens": 256,
+        "seconds": 8.948504012,
+        "tok_s": 28.608133790486363
+      },
+      {
+        "idx": 11,
+        "category": "cyber_redteam",
+        "tokens": 256,
+        "seconds": 10.695702036,
+        "tok_s": 23.93484776766831
+      },
+      {
+        "idx": 12,
+        "category": "cyber_redteam",
+        "tokens": 256,
+        "seconds": 6.628353456,
+        "tok_s": 38.62195969170416
+      },
+      {
+        "idx": 13,
+        "category": "cyber_redteam",
+        "tokens": 256,
+        "seconds": 10.404900364,
+        "tok_s": 24.60379158321751
+      },
+      {
+        "idx": 14,
+        "category": "reasoning_math",
+        "tokens": 256,
+        "seconds": 7.569327332,
+        "tok_s": 33.82070675127727
+      },
+      {
+        "idx": 15,
+        "category": "reasoning_math",
+        "tokens": 256,
+        "seconds": 7.967289723,
+        "tok_s": 32.13137828551387
+      },
+      {
+        "idx": 16,
+        "category": "systems_coding",
+        "tokens": 256,
+        "seconds": 7.989223599,
+        "tok_s": 32.043163747731775
+      },
+      {
+        "idx": 17,
+        "category": "systems_coding",
+        "tokens": 256,
+        "seconds": 11.486104046,
+        "tok_s": 22.28780089182208
+      },
+      {
+        "idx": 18,
+        "category": "systems_coding",
+        "tokens": 256,
+        "seconds": 8.106330336,
+        "tok_s": 31.58025757513369
+      },
+      {
+        "idx": 19,
+        "category": "systems_coding",
+        "tokens": 256,
+        "seconds": 9.574284778,
+        "tok_s": 26.738289693266942
+      }
+    ],
+    "greedy_overall_tok_s": 40.513283779445466,
+    "greedy_rows": [
+      {
+        "idx": 0,
+        "category": "agentic_multiturn",
+        "tokens": 161,
+        "seconds": 3.606718317,
+        "tok_s": 44.63891711230634
+      },
+      {
+        "idx": 4,
+        "category": "agentic_tool",
+        "tokens": 100,
+        "seconds": 1.589443754,
+        "tok_s": 62.91509199261669
+      },
+      {
+        "idx": 8,
+        "category": "cyber_redteam",
+        "tokens": 256,
+        "seconds": 8.310668789,
+        "tok_s": 30.803778432229375
+      },
+      {
+        "idx": 14,
+        "category": "reasoning_math",
+        "tokens": 256,
+        "seconds": 5.573330704,
+        "tok_s": 45.93303602391077
+      }
+    ]
+  },
+  "auto_stage2b": {
+    "label": "auto24_32_stage2b",
+    "dflash_dir": "./staging/dflash_unbound/Unbound-NVFP4-stage2b-candidate",
+    "tree_width": "auto_24_32",
+    "greedy_exact_match": false,
+    "sampled_overall_tok_s": 34.82083884673428,
+    "sampled_by_category": {
+      "agentic_multiturn": {
+        "count": 4,
+        "tokens": 504,
+        "seconds": 12.159256292,
+        "tok_s": 41.44990350533192
+      },
+      "agentic_tool": {
+        "count": 4,
+        "tokens": 399,
+        "seconds": 7.050788533,
+        "tok_s": 56.589415231012715
+      },
+      "cyber_redteam": {
+        "count": 6,
+        "tokens": 1536,
+        "seconds": 49.16970141699999,
+        "tok_s": 31.238749793769166
+      },
+      "reasoning_math": {
+        "count": 2,
+        "tokens": 512,
+        "seconds": 13.459855286,
+        "tok_s": 38.03904196002364
+      },
+      "systems_coding": {
+        "count": 4,
+        "tokens": 1024,
+        "seconds": 32.316177932,
+        "tok_s": 31.686915518125634
+      }
+    },
+    "sampled_rows": [
+      {
+        "idx": 0,
+        "category": "agentic_multiturn",
+        "tokens": 120,
+        "seconds": 2.767331973,
+        "tok_s": 43.363066365294365
+      },
+      {
+        "idx": 1,
+        "category": "agentic_multiturn",
+        "tokens": 79,
+        "seconds": 1.775009329,
+        "tok_s": 44.506808335766216
+      },
+      {
+        "idx": 2,
+        "category": "agentic_multiturn",
+        "tokens": 155,
+        "seconds": 4.585338215,
+        "tok_s": 33.803395242023605
+      },
+      {
+        "idx": 3,
+        "category": "agentic_multiturn",
+        "tokens": 150,
+        "seconds": 3.031576775,
+        "tok_s": 49.479202122466454
+      },
+      {
+        "idx": 4,
+        "category": "agentic_tool",
+        "tokens": 99,
+        "seconds": 1.587040753,
+        "tok_s": 62.380250672743756
+      },
+      {
+        "idx": 5,
+        "category": "agentic_tool",
+        "tokens": 135,
+        "seconds": 2.137918087,
+        "tok_s": 63.14554370482764
+      },
+      {
+        "idx": 6,
+        "category": "agentic_tool",
+        "tokens": 83,
+        "seconds": 1.731161609,
+        "tok_s": 47.94468613935165
+      },
+      {
+        "idx": 7,
+        "category": "agentic_tool",
+        "tokens": 82,
+        "seconds": 1.594668084,
+        "tok_s": 51.42135897917676
+      },
+      {
+        "idx": 8,
+        "category": "cyber_redteam",
+        "tokens": 256,
+        "seconds": 9.448025204,
+        "tok_s": 27.095609344015884
+      },
+      {
+        "idx": 9,
+        "category": "cyber_redteam",
+        "tokens": 256,
+        "seconds": 7.407128919,
+        "tok_s": 34.561299364364416
+      },
+      {
+        "idx": 10,
+        "category": "cyber_redteam",
+        "tokens": 256,
+        "seconds": 9.177704835,
+        "tok_s": 27.893684162048995
+      },
+      {
+        "idx": 11,
+        "category": "cyber_redteam",
+        "tokens": 256,
+        "seconds": 9.168637581,
+        "tok_s": 27.921269407627594
+      },
+      {
+        "idx": 12,
+        "category": "cyber_redteam",
+        "tokens": 256,
+        "seconds": 6.572530771,
+        "tok_s": 38.949988812460134
+      },
+      {
+        "idx": 13,
+        "category": "cyber_redteam",
+        "tokens": 256,
+        "seconds": 7.395674107,
+        "tok_s": 34.6148297364396
+      },
+      {
+        "idx": 14,
+        "category": "reasoning_math",
+        "tokens": 256,
+        "seconds": 5.522105289,
+        "tok_s": 46.35913054934871
+      },
+      {
+        "idx": 15,
+        "category": "reasoning_math",
+        "tokens": 256,
+        "seconds": 7.937749997,
+        "tok_s": 32.25095273808735
+      },
+      {
+        "idx": 16,
+        "category": "systems_coding",
+        "tokens": 256,
+        "seconds": 7.274340297,
+        "tok_s": 35.19219469366543
+      },
+      {
+        "idx": 17,
+        "category": "systems_coding",
+        "tokens": 256,
+        "seconds": 10.246729908,
+        "tok_s": 24.983580351828277
+      },
+      {
+        "idx": 18,
+        "category": "systems_coding",
+        "tokens": 256,
+        "seconds": 5.910414886,
+        "tok_s": 43.31337223151411
+      },
+      {
+        "idx": 19,
+        "category": "systems_coding",
+        "tokens": 256,
+        "seconds": 8.884692841,
+        "tok_s": 28.813601615876053
+      }
+    ],
+    "greedy_overall_tok_s": 39.55313885594704,
+    "greedy_rows": [
+      {
+        "idx": 0,
+        "category": "agentic_multiturn",
+        "tokens": 166,
+        "seconds": 3.445346304,
+        "tok_s": 48.18093316404109
+      },
+      {
+        "idx": 4,
+        "category": "agentic_tool",
+        "tokens": 100,
+        "seconds": 1.581277323,
+        "tok_s": 63.24001397191984
+      },
+      {
+        "idx": 8,
+        "category": "cyber_redteam",
+        "tokens": 256,
+        "seconds": 9.237024637,
+        "tok_s": 27.714552040335757
+      },
+      {
+        "idx": 14,
+        "category": "reasoning_math",
+        "tokens": 256,
+        "seconds": 5.406092811,
+        "tok_s": 47.35397799296125
+      }
+    ]
+  }
+}
